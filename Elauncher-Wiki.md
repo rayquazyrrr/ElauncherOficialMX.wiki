@@ -1,4 +1,3 @@
-![](https://cdn.discordapp.com/attachments/1273140243599720449/1296300808438153227/icon.png?ex=6711c9b4&is=67107834&hm=173628930a0f9d45b2be3023dca86aa58624e0063e6276253f5c653efd6044b4&)
 # Elauncher Wiki
 
 [¡Click Para Descargar elauncher!](https://github.com/rayquazyrrr/ElauncherOficialMX/releases/download/Download/Elauncher.exe)
@@ -78,4 +77,6 @@ Las actualizaciones de Elauncher son manuales. Para actualizar, deberás descarg
 Si necesitas ayuda o tienes alguna pregunta, puedes contactar con el equipo de soporte a través de [Discord](https://discord.gg/yrJN6DeHW7). Para emergencias, envía un mensaje directo en Discord.
 
 Discord: [https://discord.gg/yrJN6DeHW7](https://discord.gg/yrJN6DeHW7)
+
+![](https://cdn.discordapp.com/attachments/1273140243599720449/1296300808438153227/icon.png?ex=6711c9b4&is=67107834&hm=173628930a0f9d45b2be3023dca86aa58624e0063e6276253f5c653efd6044b4&)
 
