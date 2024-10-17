@@ -3,14 +3,14 @@
 ¡Bienvenido a la wiki de Elauncher! Este documento tiene como objetivo proporcionarte toda la información necesaria para instalar, configurar y usar Elauncher. Aquí encontrarás tutoriales, resolución de problemas y respuestas a preguntas frecuentes.
 
 ## Índice
-1. Introducción
-2. Instalación
-3. Configuración
-4. Interfaz de Usuario
-5. Gestión de Versiones de Minecraft
-6. Soporte y Actualizaciones
-7. Preguntas Frecuentes
-8. Contacto y Soporte
+1. [Introducción](https://github.com/rayquazyrrr/ElauncherOficialMX/wiki/Elauncher#introducci%C3%B3n)
+2. [Instalación](https://github.com/rayquazyrrr/ElauncherOficialMX/wiki/Elauncher#instalaci%C3%B3n)
+3. [Configuración](https://github.com/rayquazyrrr/ElauncherOficialMX/wiki/Elauncher#configuraci%C3%B3n)
+4. [Interfaz de Usuario](https://github.com/rayquazyrrr/ElauncherOficialMX/wiki/Elauncher#interfaz-de-usuario)
+5. [Gestión de Versiones de Minecraft](https://github.com/rayquazyrrr/ElauncherOficialMX/wiki/Elauncher#gesti%C3%B3n-de-versiones-de-minecraft)
+6. [Soporte y Actualizaciones](https://github.com/rayquazyrrr/ElauncherOficialMX/wiki/Elauncher#soporte-y-actualizaciones)
+7. [Preguntas Frecuentes](https://github.com/rayquazyrrr/ElauncherOficialMX/wiki/Elauncher#preguntas-frecuentes)
+8. [Contacto y Soporte](https://github.com/rayquazyrrr/ElauncherOficialMX/wiki/Elauncher#contacto-y-soporte)
 
 ---
 
@@ -62,17 +62,10 @@ Las actualizaciones de Elauncher son manuales. Para actualizar, deberás descarg
 1. **¿Cómo asigno más memoria a Minecraft?**
    - Puedes cambiar la memoria asignada desde el menú de configuración en "Minecraft".
 
-2. **¿Cómo puedo agregar mods?**
-   - Elauncher detecta automáticamente los mods que están en la carpeta `mods` de Minecraft. Puedes gestionarlos desde tu `%appdata%` en la carpeta `.minecraft`.
-
-3. **¿Es compatible con Windows 7?**
+2. **¿Es compatible con Windows 7?**
    - Aunque Elauncher fue probado solo en Windows 10 y 11, es posible que funcione en Windows 7. Sin embargo, la compatibilidad no está garantizada.
 
 ## Contacto y Soporte
 Si necesitas ayuda o tienes alguna pregunta, puedes contactar con el equipo de soporte a través de [Discord](https://discord.gg/yrJN6DeHW7). Para emergencias, envía un mensaje directo en Discord.
 
 Discord: [https://discord.gg/yrJN6DeHW7](https://discord.gg/yrJN6DeHW7)
-
----
-
-Esta versión refleja que Elauncher muestra las versiones de Minecraft que ya están instaladas en la carpeta `.minecraft` bajo la opción "INSTALLED".
