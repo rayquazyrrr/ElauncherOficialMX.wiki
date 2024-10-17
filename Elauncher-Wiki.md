@@ -1,6 +1,6 @@
 # Elauncher Wiki
 
-[¡Click Para Descargar elauncher!](https://github.com/rayquazyrrr/ElauncherOficialMX/releases/download/test/main.exe)
+[¡Click Para Descargar elauncher!](https://github.com/rayquazyrrr/ElauncherOficialMX/releases/download/Download/Elauncher.exe)
 
 ¡Bienvenido a la wiki de Elauncher! Este documento tiene como objetivo proporcionarte toda la información necesaria para instalar, configurar y usar Elauncher. Aquí encontrarás tutoriales, resolución de problemas y respuestas a preguntas frecuentes.
 
