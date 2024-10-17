@@ -59,11 +59,17 @@ En la sección "INSTALLED" del lanzador, se muestran las versiones de Minecraft 
 Las actualizaciones de Elauncher son manuales. Para actualizar, deberás descargar la nueva versión del archivo de instalación y seguir el procedimiento descrito en la sección de instalación.
 
 ## Preguntas Frecuentes
-1. **¿Cómo asigno más memoria a Minecraft?**
+1. **¿Cómo asigno más memoria a Minecraft?**  
    - Puedes cambiar la memoria asignada desde el menú de configuración en "Minecraft".
 
-2. **¿Es compatible con Windows 7?**
+2. **¿Es compatible con Windows 7?**  
    - Aunque Elauncher fue probado solo en Windows 10 y 11, es posible que funcione en Windows 7. Sin embargo, la compatibilidad no está garantizada.
+
+3. **¿El launcher tiene algún virus o roba información personal?**  
+   - No, el launcher ha sido cuidadosamente desarrollado para garantizar que esté libre de virus, malware o cualquier software malicioso. Además, no recopila ni accede a información personal sin tu consentimiento. Se han implementado medidas de seguridad para proteger los datos de los usuarios, y puedes estar seguro de que tu información está segura al utilizar el launcher.
+
+4. **¿Puedo confiar en que las actualizaciones del launcher son seguras?**  
+   - Todas las actualizaciones del launcher se distribuyen desde servidores oficiales y son verificadas antes de su instalación para garantizar que no contienen software malicioso ni comprometen la seguridad del sistema.
 
 ## Contacto y Soporte
 Si necesitas ayuda o tienes alguna pregunta, puedes contactar con el equipo de soporte a través de [Discord](https://discord.gg/yrJN6DeHW7). Para emergencias, envía un mensaje directo en Discord.
